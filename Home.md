@@ -13,3 +13,5 @@ This mod's technology generates and consumes mechanical power. It does not have 
 To make the mod feel as vanilla as possible, the number of intermediate items required for crafting is brought to a minimum. However, most blocks will require **Wooden Gears**. Crafting recipes provided by this mod should also accept any wooden gears from other mods you may have installed.
 
 ![Recipe: Wooden Gear](https://i.imgur.com/p9eQ9p0.png)
+
+On every machine, input slots are marked with _diagonal lines_; output slots are marked with _straight lines_.
