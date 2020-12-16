@@ -6,7 +6,7 @@ Mechanical Tech exposes three recipe types: `mechanicaltech:milling`, `mechanica
 
 ```json
 {
-  "type": "minecraft:milling",
+  "type": "mechanicaltech:milling",
   "ingredient": {
     "item": "minecraft:wheat"
   },
